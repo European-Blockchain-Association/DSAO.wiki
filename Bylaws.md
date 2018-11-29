@@ -70,13 +70,12 @@ This right is tied to the fulfillment of the contribution obligations.
 3. The Executive Board is elected by the General Assembly for a term of five years. The board elected at the founding meeting is elected for the same duration. Re-election is permitted. Until a new election, the board remains in office.
 
 4. The board manages the affairs of the association and performs all administrative tasks:
-..1. Preparation and implementation of the events of the association, the publication of its information resources and communications,
-..2. Conclusion of leases for premises etc.,
-..3. Convocation and preparation of the general meeting; the direction of the general meeting,
-..4. Accounting, preparation of the annual report and the fulfillment of related statutory and regulatory obligations;
-
-..5. Issuing of orders as well as the conclusion and the termination of labor, works and other contracts, which are concluded with third parties to assist in the fulfillment of the statutory duties of the association,
-..6 Admission and participation in the exclusion of members.
+* Preparation and implementation of the events of the association, the publication of its information resources and communications,
+* Conclusion of leases for premises etc.,
+* Convocation and preparation of the general meeting; the direction of the general meeting,
+* Accounting, preparation of the annual report and the fulfillment of related statutory and regulatory obligations
+* Issuing of orders as well as the conclusion and the termination of labor, works and other contracts, which are concluded with third parties to assist in the fulfillment of the statutory duties of the association,
+* Admission and participation in the exclusion of members.
 
 5. The executive committee sets itself rules of procedure.
 
@@ -115,7 +114,7 @@ f. Dissolution of the association.
 
 3. Fees to third parties: The Management Board may, if necessary and taking into account the economic circumstances, award pecuniary orders for activities for the association to third parties for a fee. These include, but are not limited to, public relations, event organization, advertising and legal activities. Should the board consider other activities of third parties to be of relevance in accordance with the purpose of the association, their assignment is also at the discretion of the board, taking into account the purpose of the association. With regard to these decisions, the Executive Board is authorized to pass resolutions in accordance with the above-mentioned rules.
 
-4. reimbursement of expenses: The Board and the members of the association, which have expenses for their club activities with the consent of the board, such as travel expenses, postage and telecommunication costs, paper or printing costs, etc., can submit these to the board for reimbursement of costs , At the discretion of the board, these are settled if they correspond to the purpose of the association and are judged necessary by the board. This does not include costs of members, in connection with the participation of the General Assembly or the exercise of simple
+4. Reimbursement of expenses: The Board and the members of the association, which have expenses for their club activities with the consent of the board, such as travel expenses, postage and telecommunication costs, paper or printing costs, etc., can submit these to the board for reimbursement of costs , At the discretion of the board, these are settled if they correspond to the purpose of the association and are judged necessary by the board. This does not include costs of members, in connection with the participation of the General Assembly or the exercise of simple
 
 Membership rights and duties are related. The Management Board is authorized to pass resolutions in accordance with the above-mentioned rules.
 
@@ -189,8 +188,8 @@ Der Ausschließungsbeschluss wird dem Mitglied schriftlich per Brief oder per E-
 
 § 4 Organe des Vereins
 (1) Organe des Vereins sind
-· die Mitgliederversammlung
-· der Vorstand 
+* die Mitgliederversammlung
+* der Vorstand 
 § 5 Rechte und Pflichten der Mitglieder
 (1) Alle Mitglieder zahlen Mitgliedsbeiträge, deren Höhe und Fälligkeit sich aus der Beitragsordnung ergibt. Für das Jahr 2019 gilt die festgelegte Beitragsordnung. Für die Folgejahre wird die Beitragsordnung jeweils von der Mitgliederversammlung auf Vorschlag des Vorstands für das jeweils folgende Geschäftsjahr beschlossen. 
 
