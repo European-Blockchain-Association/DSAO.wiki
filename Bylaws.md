@@ -70,13 +70,13 @@ This right is tied to the fulfillment of the contribution obligations.
 3. The Executive Board is elected by the General Assembly for a term of five years. The board elected at the founding meeting is elected for the same duration. Re-election is permitted. Until a new election, the board remains in office.
 
 4. The board manages the affairs of the association and performs all administrative tasks:
-a. Preparation and implementation of the events of the association, the publication of its information resources and communications,
-b. Conclusion of leases for premises etc.,
-c. Convocation and preparation of the general meeting; the direction of the general meeting,
-d. Accounting, preparation of the annual report and the fulfillment of related statutory and regulatory obligations;
+..a. Preparation and implementation of the events of the association, the publication of its information resources and communications,
+..b. Conclusion of leases for premises etc.,
+..c. Convocation and preparation of the general meeting; the direction of the general meeting,
+..d. Accounting, preparation of the annual report and the fulfillment of related statutory and regulatory obligations;
 
-e. Issuing of orders as well as the conclusion and the termination of labor, works and other contracts, which are concluded with third parties to assist in the fulfillment of the statutory duties of the association,
-f. Admission and participation in the exclusion of members.
+..e. Issuing of orders as well as the conclusion and the termination of labor, works and other contracts, which are concluded with third parties to assist in the fulfillment of the statutory duties of the association,
+..f. Admission and participation in the exclusion of members.
 
 5. The executive committee sets itself rules of procedure.
 
