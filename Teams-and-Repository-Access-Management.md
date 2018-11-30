@@ -1,6 +1,3 @@
-Guide goes here:
-
-
 ## 1. Access Team
 
 To start a new project in this GitHub you have to be a member of a team. To do so, you have to request access on the team page.
