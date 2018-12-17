@@ -34,6 +34,36 @@
 
 [2 Membership Rules](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules)
 
+[2.1 Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#21-membership)
+
+[2.2 Membership Classes](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#22-membership-classes)
+
+[2.3 Rights and Obligation of Members](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#23-rights-and-obligation-of-members)
+
+[2.3.1 General Rights & Obligations of Members](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#231-general-rights--obligations-of-members)
+
+[2.3.2 Voting Rules](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#232-voting-rules)
+
+[2.4 Late Fees, Costs and Expenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#24-late-fees-costs-and-expenses)
+
+[2.4.1 Late Fees](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#241-late-fees)
+
+[2.4.2 Costs and Expenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#242-costs-and-expenses)
+
+[2.4.3 Compliance with Policies](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#243-compliance-with-policies)
+
+[2.5 Compliance with Licenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#25-compliance-with-licences)
+
+[2.6 General Meeting](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#26-general-meeting)
+
+[2.7 Delinquency: Non-payment of fees](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#27-delinquency-non-payment-of-fees)
+
+[2.8 Termination of Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#28-termination-of-membership)
+
+[2.9 Press Releases](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#29-press-releases)
+
+[2.10 Data Processing Clause](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#210-data-processing-clause)
+
 
 [3 Membership Agreement](https://github.com/European-Blockchain-Association/DSAO/wiki/3-Membership-Agreement)
 
