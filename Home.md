@@ -104,7 +104,7 @@
 
 ### [4.8 Modifying this Process](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#48-modifying-this-process)
 
-##[5 Extra Working Group Entity Working Process](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process)
+## [5 Extra Working Group Entity Working Process](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process)
 
 ### [5.1 Principle of Agility](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#51-principle-of-agility)
 
