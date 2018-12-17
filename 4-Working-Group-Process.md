@@ -112,7 +112,7 @@ At the end of the Proposal Phase, subject to the Initiating Member's compliance 
 
 Once the WG is created, a notification will be sent to the Members with the initial list of Participants and an invitation to other Members to participate. At this time, the IT infrastructure for the WG will be established. At this point, the Implementation Phase for the WG shall commence.
 
-## 4.7.2 Funding
+### 4.7.2 Funding
 
 Working Groups may raise their own funding or request funding from the EBA’s general budget. Working Groups may submit a proposal with a milestone-based plan to requisition funding from the EBA’s general budget. Such a plan must be made publicly available via the respective entities’ EBA github. The EBA Board of Directors may or may not support this milestone-based plan and fund the respective project out of the EBA’s general budget. If the Working Group does not fulfill the milestones as described in the milestone-based plan, the Board of Directors may stop funding.
 Working Groups may appeal decisions by the EBA Board of Directors in relation to funding requests to the Blockchain Arbitration Forum.  
@@ -129,7 +129,7 @@ It is expected that some WGs will exist for a specific period of time to accompl
 
 A WG may modify their WG Charter. Any modifications to a Charter must be approved by: 1) A super-majority (two-thirds) vote of the WG Steering Committee and 2) the EBA Board of Directors.
 
-## 4.8 Modifying This Process
+## 4.8 Modifying this Process
 This process may be modified by the EBA Board of Directors with thirty (30) days written notice to the EBA Membership-at-large.
 
 
