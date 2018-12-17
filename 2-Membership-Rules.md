@@ -13,7 +13,7 @@ The EBA's founding bylaws outline five basic types of Members:
 
 These Membership types are further subdivided into a number of Membership subclasses as listed below.
 
-## Membership Classes
+## 2.2 Membership Classes
 
 | Membership Type  | MEMBERSHIP FEES per year, in Euros |
 | ------------- | ------------- |
