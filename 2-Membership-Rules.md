@@ -87,9 +87,9 @@ Any election, unless otherwise indicated in the EBA governance process, votes wi
 
 The following table gives an overview over the Voting Rights per respective Membership class:
 
-![EBA Governance Voting Rights Part 1](https://github.com/European-Blockchain-Association/DSAO/blob/master/EBA%20Governance%20Voting%20Rights.png)
+![EBA Governance Voting Rights Part 1](https://github.com/European-Blockchain-Association/DSAO/blob/master/images/EBA%20Governance%20Voting%20Rights.png)
 
-![EBA Governance Voting Rights Part 2](https://github.com/European-Blockchain-Association/DSAO/blob/master/EBA%20Governance%20Voting%20Rights_2.png)
+![EBA Governance Voting Rights Part 2](https://github.com/European-Blockchain-Association/DSAO/blob/master/images/EBA%20Governance%20Voting%20Rights_2.png)
 
 ## 2.4 Late Fees, Costs and Expenses
 
