@@ -357,3 +357,27 @@ Each member agrees that the name, address, e-mail, telephone and fax numbers of 
 ## § 10 Severability clause
 
 Should individual provisions of these Articles of Incorporation be wholly or partially ineffective or unenforceable or become ineffective or unenforceable as a result of changes in the legislation after the ​conclusion of the contract, the remaining provisions and the validity of the Articles of Association as a whole remain unaffected. The invalid or unenforceable provision shall be replaced by an effective and enforceable provision that comes as close as possible to the meaning and purpose of the invalid provision. If the articles of incorporation prove to be incomplete, the provisions which correspond to the meaning and purpose of the contract and would have been agreed upon in the case of being taken into consideration shall be deemed agreed.
+
+# Annex 2: Fee Schedule and Membership Class Selection
+
+All fees are in Euros
+
+**EBA Membership Classes:** 
+
+| Membership Type  | MEMBERSHIP FEES per year, in Euros |Check to indicate desired level of Membership|
+| ------------- | ------------- | ------------- |
+| **1a) FULL MEMBERS w. Voting Rights - Legal entities (Startups, Corporations etc.)**  | Startup: 2.500,- / Small: 15.000,- (< 50 staff) / Medium: 25.000,- (50 - 250 staff) / Large: 50.000,- (> 250 staff) / Consulting Firms: 25.000,-  ||
+|**1b) FULL MEMBERS w. Voting Rights - Natural persons**| 2.500,- p.p. ||
+|**2a) FULL ACADEMIC MEMBERS w. Voting Rights - Legal entities (Universities, Professorships etc.)**|2.500,-||
+|**2b) FULL ACADEMIC MEMBERS w. Voting Rights - Natural persons**|2.500,- p.p.||
+|**3a) HONORARY MEMBERS without Voting Rights - Legal entities**|No Membership fees||
+|**3b) HONORARY MEMBERS without Voting Rights - Natural persons**|No Membership fees||
+
+The Fees may be amended from time to time in accordance with the Bylaws and shall, from the date of such amendment, replace the previously existing Fees. Any such change shall not require re-execution of this Agreement. If such amendment has been duly approved, Member agrees to payment of such Fees.
+
+Member _______________________
+
+Signature_______________________
+
+BE SURE TO PLACE A CHECK IN THE TABLE ABOVE INDICATING YOUR DESIRED LEVEL OF MEMBERSHIP
+
