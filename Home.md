@@ -2,7 +2,7 @@
 
 ## [1 European Blockchain Association Governance Process](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process)
 
-###[1.1 Preamble](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#11-preamble)
+### [1.1 Preamble](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#11-preamble)
 
 ### [1.2 Objective](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#12-objective)
 
