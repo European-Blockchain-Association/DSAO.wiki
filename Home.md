@@ -70,7 +70,39 @@
 
 ### [Annex 2: Fee Schedule and Membership Class Selection](https://github.com/European-Blockchain-Association/DSAO/wiki/3-Membership-Agreement#annex-2-fee-schedule-and-membership-class-selection)
 
-[4 Working Group Process](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process)
+## [4 Working Group Process](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process)
+
+### [4.1 Working Group Guiding Principles](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#41-working-group-guiding-principles)
+
+### [4.2 Output of a Working Group](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#42-output-of-a-working-group)
+
+[4.2.1 Types of Output](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#421-types-of-output)
+
+[4.2.2 Code](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#422-code)
+
+[4.2.3 Non-code Output](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#423-non-code-output)
+
+### [4.3 Formation of a Working Group](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#43-formation-of-a-working-group)
+
+### [4.4 Working Group Proposal](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#44-working-group-proposal)
+
+### [4.5 Membership of a Working Group](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#45-membership-of-a-working-group)
+
+### [4.6 Participation Fees](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#46-participation-fees)
+
+### [4.7 Working Group Lifecycle](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#47-working-group-lifecycle)
+
+[4.7.1 Proposal Phase](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#471-proposal-phase)
+
+[4.7.2 Funding](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#472-funding)
+
+[4.7.3 Implementation Phase](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#473-implementation-phase)
+
+[4.7.4 Working Group Termination](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#474-working-group-termination)
+
+[4.7.5 Modifying a Working Group Charter](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#475-modifying-a-working-group-charter)
+
+### [4.8 Modifying this Process](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#48-modifying-this-process)
 
 [5 Extra Working Group Entity Working Process](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process)
 
