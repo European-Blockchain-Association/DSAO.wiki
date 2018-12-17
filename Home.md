@@ -104,8 +104,42 @@
 
 ### [4.8 Modifying this Process](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process#48-modifying-this-process)
 
-[5 Extra Working Group Entity Working Process](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process)
+##[5 Extra Working Group Entity Working Process](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process)
 
-[6 Intellectual Property Rights Policy](https://github.com/European-Blockchain-Association/DSAO/wiki/6-Intellectual-Property-Rights-Policy)
+### [5.1 Principle of Agility](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#51-principle-of-agility)
 
-[7 Antitrust Compliance Policy](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy)
+### [5.2 Supporting Committees for Extra Working Group Entities](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#52-supporting-committees-for-extra-working-group-entities)
+
+### [5.3 Participation](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#53-participation)
+
+### [5.4 Proposal of an Extra Working Group Entity](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#53-participation)
+
+### [5.5 Funding](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#55-funding)
+
+### [5.6 Voting](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#56-voting)
+
+### [5.7 Termination](https://github.com/European-Blockchain-Association/DSAO/wiki/5-Extra-Working-Group-Entity-Working-Process#57-termination)
+
+## [6 Intellectual Property Rights Policy](https://github.com/European-Blockchain-Association/DSAO/wiki/6-Intellectual-Property-Rights-Policy)
+
+## [7 Antitrust Compliance Policy](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy)
+
+### [7.1 Price Fixing](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#71-price-fixing) 
+
+### [7.2 Agreements to Allocate Markets](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#72-agreements-to-allocate-markets)
+
+### [7.3 Concerted Refusals to Deal](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#73-concerted-refusals-to-deal)
+
+### [7.4 Completion](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#74-competition)
+
+### [7.5 General Operating Procedures](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#75-general-operating-procedures)
+
+### [7.6 Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#76-membership)
+
+### [7.7 Notice of Meetings](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#77-notice-of-meetings)
+
+### [7.8 Meetings and Agenda](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#78-meetings-and-agenda)
+
+### [7.9 Distribution of Antitrust Policy](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#79-distribution-of-antitrust-policy)
+
+### [7.10 Prohibited Member Conduct](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#710-prohibited-member-conduct)
