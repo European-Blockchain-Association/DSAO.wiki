@@ -58,7 +58,7 @@ The Blockchain Arbitration Forum (BAF) is the appellate body of the EBA. The BAF
 ### 1.5 Checks and Balances
 This diagram describes the process of checks and balances and appeals within the EBA.
 
-+++ BILD Checks & Balances ++++
+![EBA Governance Checks & Balances](https://github.com/European-Blockchain-Association/DSAO/blob/master/Governance%20Checks%20%26%20Balances.png)
 
 The Blockchain Arbitration Forum (BAF) is the appellate body of the EBA. The BAF provides a venue for Members to appeal decisions made by the  Board of Directors. In such cases, the BAF can make binding decisions overruling the Board.
 
