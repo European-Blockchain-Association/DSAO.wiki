@@ -22,8 +22,7 @@
 
 [1.6 Ethical Code of Conduct](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#16-ethical-code-of-conduct)
 
-[1.6.1 Preabmle](https://github.com/European-Blockchain-
-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#161-preamble)
+[1.6.1 Preabmle](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#161-preamble)
 
 [1.6.2 Interpretation](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#162-interpretation)
 
