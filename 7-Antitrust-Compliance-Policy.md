@@ -1,3 +1,26 @@
+### [7.1 Price Fixing](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#71-price-fixing) 
+
+### [7.2 Agreements to Allocate Markets](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#72-agreements-to-allocate-markets)
+
+### [7.3 Concerted Refusals to Deal](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#73-concerted-refusals-to-deal)
+
+### [7.4 Completion](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#74-competition)
+
+### [7.5 General Operating Procedures](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#75-general-operating-procedures)
+
+### [7.6 Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#76-membership)
+
+### [7.7 Notice of Meetings](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#77-notice-of-meetings)
+
+### [7.8 Meetings and Agenda](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#78-meetings-and-agenda)
+
+### [7.9 Distribution of Antitrust Policy](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#79-distribution-of-antitrust-policy)
+
+### [7.10 Prohibited Member Conduct](https://github.com/European-Blockchain-Association/DSAO/wiki/7-Antitrust-Compliance-Policy#710-prohibited-member-conduct)
+
+
+
+
 The European Blockchain Association (EBA) combines, synchronizes and leverages blockchain-related activities of European corporations, startups, venture capitalists, and scientific institutes. The EBA serves as a superior, neutral body to aggregate and coordinate blockchain activities throughout Europe and to provide Non-European parties with a direct API into the European blockchain ecosystem.
 
 It is the express policy of the European Blockchain Association to require that all activities of the Association, and any projects, committees, or working groups organized under its auspices, be conducted strictly in accordance with current German antitrust law. This policy has been prepared to inform Members of the European Blockchain Association of this obligation.
