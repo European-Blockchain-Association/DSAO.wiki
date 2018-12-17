@@ -100,12 +100,37 @@ During the Proposal Phase, an individual designated by the Initiating Members sh
 6. Refine the Membership Participation Guidelines
 7. Define operational rules for the WG. As part of such rules, the Charter shall provide that...
 
-* The WG is open to participation by any Member who meets the criteria specified in the Membership Participation Guidelines
-* All WG meetings are announced and open to all WG Participants
-* All WG meetings are recorded via minutes and posted to a newsgroup, mailing list and/or wiki etc. available to all Working Group Members. Minutes will include the names of all participating Members, and record any decisions made by the WG. Steering Committee meetings are exempt.
-* All Materials, including drafts, are available in a public forum available to all Members.
+* ...The WG is open to participation by any Member who meets the criteria specified in the Membership Participation Guidelines
+* ...All WG meetings are announced and open to all WG Participants
+* ...All WG meetings are recorded via minutes and posted to a newsgroup, mailing list and/or wiki etc. available to all Working Group Members. Minutes will include the names of all participating Members, and record any decisions made by the WG. Steering Committee meetings are exempt.
+* ...All Materials, including drafts, are available in a public forum available to all Members.
 
 8. Engage the Members to solicit additional WG participation and define ways the WG can be leveraged across the EBA.
 9. Recruit WG Chairs (at a minimum Chair and Vice Chair). The Chairs must be employees of an EBA full an institutional member with voting rights.
+
+At the end of the Proposal Phase, subject to the Initiating Member's compliance with the terms of this Policy, and the EBA’s Executive Director's approval of the Charter, and based on the feedback from the EBA community and in consultation with the proposed WG Steering Committee, the EBA Executive Director will determine whether to create the WG. 
+
+Once the WG is created, a notification will be sent to the Members with the initial list of Participants and an invitation to other Members to participate. At this time, the IT infrastructure for the WG will be established. At this point, the Implementation Phase for the WG shall commence.
+
+## 4.7.2 Funding
+
+Working Groups may raise their own funding or request funding from the EBA’s general budget. Working Groups may submit a proposal with a milestone-based plan to requisition funding from the EBA’s general budget. Such a plan must be made publicly available via the respective entities’ EBA github. The EBA Board of Directors may or may not support this milestone-based plan and fund the respective project out of the EBA’s general budget. If the Working Group does not fulfill the milestones as described in the milestone-based plan, the Board of Directors may stop funding.
+Working Groups may appeal decisions by the EBA Board of Directors in relation to funding requests to the Blockchain Arbitration Forum.  
+
+### 4.7.3 Implementation Phase 
+
+The majority of a WG's work is intended to be accomplished during its Implementation Phase. The development of the outputs for each WG is undertaken by its Participants during this phase. The WG Steering Committee shall provide regular systematic status reporting to the EBA Board of Directors. The WG Steering Committee will provide overall coordination, will monitor progress of the WG against the WG Charter milestones and schedules, provide attention to issues involving dependencies between WG, and publish all plans, documents, reports, and interactions to the Participants in the WG as needed.
+
+### 4.7.4 Working Group Termination
+
+It is expected that some WGs will exist for a specific period of time to accomplish a specific objective and some WGs will continue for an extended period of time. Regardless, at some point in time the operation of WGs may need to be terminated. Two events may trigger the termination of a WG: 1) A super-majority (two-thirds) of the WG Steering Committee requests to the EBA Board of Directors that the WG be terminated, or 2) the WG is deemed inactive or non-compliant with the WG's Charter by the EBA Board of Directors in their sole discretion. The EBA Board of Directors may terminate a WG by putting a public notice on the WG mailing list. 
+
+### 4.7.5 Modifying a Working Group Charter
+
+A WG may modify their WG Charter. Any modifications to a Charter must be approved by: 1) A super-majority (two-thirds) vote of the WG Steering Committee and 2) the EBA Board of Directors.
+
+## 4.8 Modifying This Process
+This process may be modified by the EBA Board of Directors with thirty (30) days written notice to the EBA Membership-at-large.
+
 
 
