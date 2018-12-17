@@ -1,14 +1,14 @@
 # Table of Contents
 
-[1 European Blockchain Association Governance Process](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process)
+## [1 European Blockchain Association Governance Process](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process)
 
-[1.1 Preamble](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#11-preamble)
+###[1.1 Preamble](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#11-preamble)
 
-[1.2 Objective](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#12-objective)
+### [1.2 Objective](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#12-objective)
 
-[1.3 DSAO Structure](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#13-dsao-structure)
+### [1.3 DSAO Structure](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#13-dsao-structure)
 
-[1.4 Core Elements of the DSAO](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#14-core-elements-of-the-dsao)
+### [1.4 Core Elements of the DSAO](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#14-core-elements-of-the-dsao)
 
 [1.4.1 EBA Board of Directors](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#141-eba-board-of-directors)
 
@@ -18,9 +18,9 @@
 
 [1.4.4 Blockchain Arbitration Forum (BAF)](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#144-blockchain-arbitration-forum-baf)
 
-[1.5 Checks and Balances](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#15-checks-and-balances)
+### [1.5 Checks and Balances](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#15-checks-and-balances)
 
-[1.6 Ethical Code of Conduct](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#16-ethical-code-of-conduct)
+### [1.6 Ethical Code of Conduct](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#16-ethical-code-of-conduct)
 
 [1.6.1 Preabmle](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#161-preamble)
 
@@ -32,19 +32,19 @@
 
 [1.6.5 Principles for Member Conduct](https://github.com/European-Blockchain-Association/DSAO/wiki/1-European-Blockchain-Association-Governance-Process#165-principles-for-member-conduct)
 
-[2 Membership Rules](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules)
+## [2 Membership Rules](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules)
 
-[2.1 Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#21-membership)
+### [2.1 Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#21-membership)
 
-[2.2 Membership Classes](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#22-membership-classes)
+### [2.2 Membership Classes](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#22-membership-classes)
 
-[2.3 Rights and Obligation of Members](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#23-rights-and-obligation-of-members)
+### [2.3 Rights and Obligation of Members](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#23-rights-and-obligation-of-members)
 
 [2.3.1 General Rights & Obligations of Members](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#231-general-rights--obligations-of-members)
 
 [2.3.2 Voting Rules](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#232-voting-rules)
 
-[2.4 Late Fees, Costs and Expenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#24-late-fees-costs-and-expenses)
+### [2.4 Late Fees, Costs and Expenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#24-late-fees-costs-and-expenses)
 
 [2.4.1 Late Fees](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#241-late-fees)
 
@@ -52,20 +52,23 @@
 
 [2.4.3 Compliance with Policies](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#243-compliance-with-policies)
 
-[2.5 Compliance with Licenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#25-compliance-with-licences)
+### [2.5 Compliance with Licenses](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#25-compliance-with-licences)
 
-[2.6 General Meeting](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#26-general-meeting)
+### [2.6 General Meeting](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#26-general-meeting)
 
-[2.7 Delinquency: Non-payment of fees](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#27-delinquency-non-payment-of-fees)
+### [2.7 Delinquency: Non-payment of fees](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#27-delinquency-non-payment-of-fees)
 
-[2.8 Termination of Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#28-termination-of-membership)
+### [2.8 Termination of Membership](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#28-termination-of-membership)
 
-[2.9 Press Releases](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#29-press-releases)
+### [2.9 Press Releases](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#29-press-releases)
 
-[2.10 Data Processing Clause](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#210-data-processing-clause)
+### [2.10 Data Processing Clause](https://github.com/European-Blockchain-Association/DSAO/wiki/2-Membership-Rules#210-data-processing-clause)
 
+## [3 Membership Agreement](https://github.com/European-Blockchain-Association/DSAO/wiki/3-Membership-Agreement)
 
-[3 Membership Agreement](https://github.com/European-Blockchain-Association/DSAO/wiki/3-Membership-Agreement)
+### [Annex 1: Bylaws](https://github.com/European-Blockchain-Association/DSAO/wiki/3-Membership-Agreement#annex-1-bylaws)
+
+### [Annex 2: Fee Schedule and Membership Class Selection](https://github.com/European-Blockchain-Association/DSAO/wiki/3-Membership-Agreement#annex-2-fee-schedule-and-membership-class-selection)
 
 [4 Working Group Process](https://github.com/European-Blockchain-Association/DSAO/wiki/4-Working-Group-Process)
 
