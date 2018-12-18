@@ -35,7 +35,7 @@ Further technical details are described on the wiki of the EBA github organizati
 
 Working Groups may produce non-code materials and assets. ‘Non-code materials’ is used to describe assets that are not code. Such assets could be a technology roadmap, test suite, documentation, specification, or a marketing program (i.e. a set of activities which may be undertaken by a WG to promote EBA technology and Members companies in a specific market or geography. Example Marketing Programs could include participation in a trade show, joint press release put out by the EBA, the creation of a logo to identify the Working Group, co-sponsored webinars to create leads for WG participants, etc.).
 
-Unless otherwise approved by the EBA Board of Directors, any third party content used by a WG in the creation of non-code materials must be adhere to common standards the standards for intellectual property protection applicable in the jurisdiction of Bavaria, Germany. Plagiarism or unauthorized usage of third party materials protected by applicable IP protections such as trademarks, copyright and patent law are prohibited and such infringement my result in the sanctioning of an offending Member by the Board of Directors.
+Unless otherwise approved by the EBA Board of Directors, any third party content used by a WG in the creation of non-code materials must be adhere to common standards the standards for intellectual property protection applicable in the jurisdiction of Germany. Plagiarism or unauthorized usage of third party materials protected by applicable IP protections such as trademarks, copyright and patent law are prohibited and such infringement my result in the sanctioning of an offending Member by the Board of Directors.
 
 ## 4.3 Formation of a Working Group
 
