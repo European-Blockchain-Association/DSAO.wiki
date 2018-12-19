@@ -348,13 +348,13 @@ Membership rights and duties are related. The Management Board is authorized to 
 7. The liability of the Management Board is limited to intent. The board is not liable for negligence and gross negligence.
 
 
-## § 9 Data processing clause
+## § 10 Data processing clause
 The member agrees with its accession that all personal data disclosed or become known within the framework of the membership may be stored, processed and used by the association exclusively in strict connection to the purpose of the association.
 
 Each member agrees that the name, address, e-mail, telephone and fax numbers of members as well as members of tax advisory and legal professions, which are required to professional secrecy, may be disclosed and allow them to use the same, solely in the interest of orientation on the purpose of the association to promote and support the implementation of the association's goals.
 
 
-## § 10 Severability clause
+## § 11 Severability clause
 
 Should individual provisions of these Articles of Incorporation be wholly or partially ineffective or unenforceable or become ineffective or unenforceable as a result of changes in the legislation after the ​conclusion of the contract, the remaining provisions and the validity of the Articles of Association as a whole remain unaffected. The invalid or unenforceable provision shall be replaced by an effective and enforceable provision that comes as close as possible to the meaning and purpose of the invalid provision. If the articles of incorporation prove to be incomplete, the provisions which correspond to the meaning and purpose of the contract and would have been agreed upon in the case of being taken into consideration shall be deemed agreed.
 
