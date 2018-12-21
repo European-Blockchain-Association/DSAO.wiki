@@ -189,39 +189,59 @@ Address: Oskar-von-Miller-Ring 36 80333 München
 Attention: Mr. Michael Reuter
 Email: info@eublas.org
 
-Signature:______________________________________________________
+Legal Entities (ONLY Membership Type 1a, 2a, 3a)
 
-Name:___________________________________________________________
+Name of the Institution: ______________________________________________
 
-Title:__________________________________________________________
+Address: __________________________________________________________
 
-Date:___________________________________________________________
+Country: __________________________________________________________
 
+Attention: _________________________________________________________
 
+Name of the Representative: __________________________________________
 
+Title of the Representative: ___________________________________________
 
-**Member:**
+E-Mail: ___________________________________________________________
 
-Company:________________________________________________________
+Telephone: ________________________________________________________
 
-Address:________________________________________________________
+Ethereum Address: _________________________________________________
 
-Attention:______________________________________________________
+By signing this document, you agree that you have read the bylaws and agree with the governance process of the European Blockchain Association e. V.
 
-Email:__________________________________________________________
-
-Telephone:______________________________________________________
-
-Signature:______________________________________________________
-
-Name:___________________________________________________________
-
-Title:__________________________________________________________
-
-Date:___________________________________________________________
+Location, Date:  ______________________________________________________
 
 
-Ethereum Address:_______________________________________________
+
+Signature:	_______________________________________________________
+
+Natural Person (ONLY Membership Type 1b, 2b, 3b)
+
+Name of the Representative: __________________________________________
+
+Address: __________________________________________________________
+
+Country: __________________________________________________________
+
+E-Mail: ___________________________________________________________
+
+Telephone: ________________________________________________________
+
+Ethereum Address: _________________________________________________
+
+
+By signing this document, you agree that you have read the bylaws and agree with the governance process of the European Blockchain Association e. V.
+
+
+Location, Date: ______________________________________________________
+
+
+
+Signature:	_______________________________________________________
+
+
 
 # Annex 1: Bylaws
 
@@ -230,7 +250,7 @@ Ethereum Address:_______________________________________________
 2. The club is based in Munich.
 3. Fiscal year is the calendar year.
 
-## § 2 Purpose of the association
+## § 2 Purpose of the Association
 1. The purpose of the association is the promotion of the exchange of opinions and experiences as well as the exploration of the potentials of Blockchain and Distributed Ledger Technologies (DLT).
 
 2. The purpose is achieved in particular by:
@@ -244,7 +264,7 @@ Ethereum Address:_______________________________________________
 
 2. The association is selfless and non-partisan; he does not pursue primarily self-economic purposes. Funds of the association may only be used for statutory purposes. The members receive no profit shares and in their capacity as members also no other donations from means of the federation.
 
-## § 3 membership
+## § 3 Membership
 1. Members of the Association may be natural or legal persons as well as professorships, universities and public or private law entities. The admission takes place after written application by the potential member and by confirmation of the executive committee.
 
 2. The membership of the association requires the natural age of the majority of the member.
@@ -270,7 +290,7 @@ The exclusion decision will be communicated to the member in writing by letter o
 
 9. Upon termination of membership, there is no entitlement to a share of the association's assets.
 
-## § 4 organs of the association
+## § 4 Organs of the Association
 1. Organs of the association are
 * The general meeting
 * The board
@@ -348,13 +368,13 @@ Membership rights and duties are related. The Management Board is authorized to 
 7. The liability of the Management Board is limited to intent. The board is not liable for negligence and gross negligence.
 
 
-## § 10 Data processing clause
+## § 10 Data Processing Clause
 The member agrees with its accession that all personal data disclosed or become known within the framework of the membership may be stored, processed and used by the association exclusively in strict connection to the purpose of the association.
 
 Each member agrees that the name, address, e-mail, telephone and fax numbers of members as well as members of tax advisory and legal professions, which are required to professional secrecy, may be disclosed and allow them to use the same, solely in the interest of orientation on the purpose of the association to promote and support the implementation of the association's goals.
 
 
-## § 11 Severability clause
+## § 11 Severability Clause
 
 Should individual provisions of these Articles of Incorporation be wholly or partially ineffective or unenforceable or become ineffective or unenforceable as a result of changes in the legislation after the ​conclusion of the contract, the remaining provisions and the validity of the Articles of Association as a whole remain unaffected. The invalid or unenforceable provision shall be replaced by an effective and enforceable provision that comes as close as possible to the meaning and purpose of the invalid provision. If the articles of incorporation prove to be incomplete, the provisions which correspond to the meaning and purpose of the contract and would have been agreed upon in the case of being taken into consideration shall be deemed agreed.
 
